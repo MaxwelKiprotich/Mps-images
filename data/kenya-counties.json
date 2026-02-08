@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "COUNTY": "Nairobi",
+        "COUNTY_CODE": "047",
+        "REGION": "Nairobi",
+        "AREA_KM2": 694.9,
+        "POPULATION": "4,397,073"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [36.749, -1.219],
+          [36.923, -1.219],
+          [36.923, -1.431],
+          [36.749, -1.431],
+          [36.749, -1.219]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "COUNTY": "Nakuru",
+        "COUNTY_CODE": "032",
+        "REGION": "Rift Valley",
+        "AREA_KM2": 7509.5,
+        "POPULATION": "2,162,202"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [35.5, -0.5],
+          [36.5, -0.5],
+          [36.5, -1.5],
+          [35.5, -1.5],
+          [35.5, -0.5]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "COUNTY": "Kakamega",
+        "COUNTY_CODE": "037",
+        "REGION": "Western",
+        "AREA_KM2": 3033.8,
+        "POPULATION": "1,867,579"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [34.5, 0.1],
+          [35.0, 0.1],
+          [35.0, 0.6],
+          [34.5, 0.6],
+          [34.5, 0.1]
+        ]]
+      }
+    }
+  ]
+}

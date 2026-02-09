@@ -1,0 +1,338 @@
+{
+  "governors": [
+    {
+      "id": "001",
+      "county": "Mombasa",
+      "governor_name": "Abdul Shariff Nassir",
+      "party": "",
+      "image_url": "/governors/Abdul Shariff Nassir - Mombasa Governor.jpg"
+    },
+    {
+      "id": "002",
+      "county": "Kwale",
+      "governor_name": "Fatuma Mohammed Machani",
+      "party": "",
+      "image_url": "/governors/Fatuma Mohammed Machani - Governor Kwale.jpg"
+    },
+    {
+      "id": "003",
+      "county": "Kilifi",
+      "governor_name": "Gideon Maitha Mung'aro",
+      "party": "",
+      "image_url": "/governors/Gideon Maitha Mung'aro - Kilifi Governor.jpg"
+    },
+    {
+      "id": "004",
+      "county": "Tana River",
+      "governor_name": "Dhadho Gaddae Godhana",
+      "party": "",
+      "image_url": "/governors/Dhadho Gaddae Godhana - Tana River Governor.jpg"
+    },
+    {
+      "id": "005",
+      "county": "Lamu",
+      "governor_name": "Issa Abdalla Timamy",
+      "party": "",
+      "image_url": "/governors/Issa Abdalla Timamy - Lamu Governor.jpg"
+    },
+    {
+      "id": "006",
+      "county": "Taita Taveta",
+      "governor_name": "Andrew Mwadime",
+      "party": "",
+      "image_url": "/governors/Andrew Mwadime - Taita Taveta Governor.jpg"
+    },
+    {
+      "id": "007",
+      "county": "Garissa",
+      "governor_name": "Nathif Adam Jama",
+      "party": "",
+      "image_url": "/governors/Nathif Adam Jama - Garissa Governor.jpg"
+    },
+    {
+      "id": "008",
+      "county": "Wajir",
+      "governor_name": "Ahmed Abdullahi",
+      "party": "",
+      "image_url": "/governors/Ahmed Abdullahi - Wajir Governor.jpg"
+    },
+    {
+      "id": "009",
+      "county": "Mandera",
+      "governor_name": "Mohamed Adan Khalif",
+      "party": "",
+      "image_url": "/governors/Mohamed Adan Khalif - Mandera Governor.jpg"
+    },
+    {
+      "id": "010",
+      "county": "Marsabit",
+      "governor_name": "",
+      "party": "",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "011",
+      "county": "Isiolo",
+      "governor_name": "Abdi Ibrahim Hassan",
+      "party": "",
+      "image_url": "/governors/Abdi Ibrahim Hassan - Governor Isiolo.jpg"
+    },
+    {
+      "id": "012",
+      "county": "Meru",
+      "governor_name": "Isaac Mutuma M'Ethingia",
+      "party": "",
+      "image_url": "/governors/Isaac Mutuma M'Ethingia - Governor Meru.jpg"
+    },
+    {
+      "id": "013",
+      "county": "Tharaka Nithi",
+      "governor_name": "Muthomi Njuki",
+      "party": "",
+      "image_url": "/governors/Muthomi Njuki - Governor Tharaka Nithi.jpg"
+    },
+    {
+      "id": "014",
+      "county": "Embu",
+      "governor_name": "Cecily Mutitu Mbarire",
+      "party": "",
+      "image_url": "/governors/Cecily Mutitu Mbarire - Governor Embu.jpg"
+    },
+    {
+      "id": "015",
+      "county": "Kitui",
+      "governor_name": "Dr. Julius Makau Malombe",
+      "party": "",
+      "image_url": "/governors/Dr. Julius Makau Malombe - Governor Kitui.jpg"
+    },
+    {
+      "id": "016",
+      "county": "Machakos",
+      "governor_name": "Wavinya Ndeti",
+      "party": "",
+      "image_url": "/governors/Wavinya Ndeti - Governor Machakos.jpg"
+    },
+    {
+      "id": "017",
+      "county": "Makueni",
+      "governor_name": "Mutula Kilonzo Jr",
+      "party": "",
+      "image_url": "/governors/Mutula Kilonzo Jr - Governor Makueni.jpg"
+    },
+    {
+      "id": "018",
+      "county": "Nyandarua",
+      "governor_name": "Dr. Moses Ndirangu Kiarie Badilisha",
+      "party": "",
+      "image_url": "/governors/Dr. Moses Ndirangu Kiarie Badilisha - Governor Nyandarua.jpg"
+    },
+    {
+      "id": "019",
+      "county": "Nyeri",
+      "governor_name": "Dr. Edward Mutahi Kahiga",
+      "party": "",
+      "image_url": "/governors/Dr. Edward Mutahi Kahiga - Governor Nyeri.jpg"
+    },
+    {
+      "id": "020",
+      "county": "Kirinyaga",
+      "governor_name": "Anne Mumbi Waiguru",
+      "party": "",
+      "image_url": "/governors/Anne Mumbi Waiguru - Governor Kirinyaga.jpg"
+    },
+    {
+      "id": "021",
+      "county": "Murang'a",
+      "governor_name": "Irungu Kang'ata",
+      "party": "",
+      "image_url": "/governors/Irungu Kang'ata - Governor Murang'a.jpg"
+    },
+    {
+      "id": "022",
+      "county": "Kiambu",
+      "governor_name": "Dr. Paul Kimani Wamatangi",
+      "party": "",
+      "image_url": "/governors/Dr. Paul Kimani Wamatangi - Governor Kiambu.jpg"
+    },
+    {
+      "id": "023",
+      "county": "Turkana",
+      "governor_name": "Jeremiah Ekamais Lomorukai",
+      "party": "",
+      "image_url": "/governors/Jeremiah Ekamais Lomorukai - Governor Turkana.jpg"
+    },
+    {
+      "id": "024",
+      "county": "West Pokot",
+      "governor_name": "Simon Kachapin Kitalei",
+      "party": "",
+      "image_url": "/governors/Simon Kachapin Kitalei - Governor Pokot.jpg"
+    },
+    {
+      "id": "025",
+      "county": "Samburu",
+      "governor_name": "Jonathan Lelelit Lati",
+      "party": "",
+      "image_url": "/governors/Jonathan Lelelit Lati - Governor Samburu.jpg"
+    },
+    {
+      "id": "026",
+      "county": "Trans Nzoia",
+      "governor_name": "Hon. George Natembeya MBS",
+      "party": "",
+      "image_url": "/governors/Hon. George Natembeya MBS - Governor Trans Nzoia.jpg"
+    },
+    {
+      "id": "027",
+      "county": "Uasin Gishu",
+      "governor_name": "Jonathan Bii",
+      "party": "",
+      "image_url": "/governors/Jonathan Bii - Governor Uasin Gishu.jpg"
+    },
+    {
+      "id": "028",
+      "county": "Elgeyo Marakwet",
+      "governor_name": "Wisley Rotich",
+      "party": "",
+      "image_url": "/governors/Wisley Rotich - Governor Elgeyo Marakwet.jpg"
+    },
+    {
+      "id": "029",
+      "county": "Nandi",
+      "governor_name": "Stephen Kipyego Sang",
+      "party": "",
+      "image_url": "/governors/Stephen Kipyego Sang - Governor Nandi.jpg"
+    },
+    {
+      "id": "030",
+      "county": "Baringo",
+      "governor_name": "Benjamin Chesire Cheboi",
+      "party": "",
+      "image_url": "/governors/Benjamin Chesire Cheboi - Governor Baringo.jpg"
+    },
+    {
+      "id": "031",
+      "county": "Laikipia",
+      "governor_name": "Joshua Wakahora Irungu",
+      "party": "",
+      "image_url": "/governors/Joshua Wakahora Irungu - Governor Laikipia.jpg"
+    },
+    {
+      "id": "032",
+      "county": "Nakuru",
+      "governor_name": "Susan Wakarura Kihika",
+      "party": "",
+      "image_url": "/governors/Susan Wakarura Kihika - Governor Nakuru.jpg"
+    },
+    {
+      "id": "033",
+      "county": "Narok",
+      "governor_name": "Patrick Keturet Ole Ntutu",
+      "party": "",
+      "image_url": "/governors/Patrick Keturet Ole Ntutu - Governor Narok.jpg"
+    },
+    {
+      "id": "034",
+      "county": "Kajiado",
+      "governor_name": "Joseph Jama Ole Lenku",
+      "party": "",
+      "image_url": "/governors/Joseph Jama Ole Lenku - Governor Kajiado.jpg"
+    },
+    {
+      "id": "035",
+      "county": "Kericho",
+      "governor_name": "Dr. Erick Kipkoech Mutai",
+      "party": "",
+      "image_url": "/governors/Dr. Erick Kipkoech Mutai - Governor Kericho.jpg"
+    },
+    {
+      "id": "036",
+      "county": "Bomet",
+      "governor_name": "Prof. Hillary K. Barchok",
+      "party": "",
+      "image_url": "/governors/Prof. Hillary K. Barchok - Governor Bomet.jpg"
+    },
+    {
+      "id": "037",
+      "county": "Kakamega",
+      "governor_name": "FCPA Fernandes Barasa",
+      "party": "",
+      "image_url": "/governors/FCPA Fernandes Barasa - Governor Kakamega.jpg"
+    },
+    {
+      "id": "038",
+      "county": "Vihiga",
+      "governor_name": "Dr. Wilber Khasilwa Ottichilo",
+      "party": "",
+      "image_url": "/governors/Dr. Wilber Khasilwa Ottichilo - Governor Vihiga.jpg"
+    },
+    {
+      "id": "039",
+      "county": "Bungoma",
+      "governor_name": "Kenneth Makelo Lusaka",
+      "party": "",
+      "image_url": "/governors/Kenneth Makelo Lusaka - Governor Bungoma.jpg"
+    },
+    {
+      "id": "040",
+      "county": "Busia",
+      "governor_name": "Dr. Paul Nyongesa Otuoma",
+      "party": "",
+      "image_url": "/governors/Dr. Paul Nyongesa Otuoma - Governor Busia.jpg"
+    },
+    {
+      "id": "041",
+      "county": "Siaya",
+      "governor_name": "James Orengo",
+      "party": "",
+      "image_url": "/governors/James Orengo - Governor Siaya.jpg"
+    },
+    {
+      "id": "042",
+      "county": "Kisumu",
+      "governor_name": "Prof. Peter Anyang' Nyong'o",
+      "party": "",
+      "image_url": "/governors/Prof. Peter Anyang' Nyong'o - Governor Kisumu.jpg"
+    },
+    {
+      "id": "043",
+      "county": "Homa Bay",
+      "governor_name": "Gladys Atieno Nyasuna Wanga",
+      "party": "",
+      "image_url": "/governors/Gladys Atieno Nyasuna Wanga - Governor Homabay.jpg"
+    },
+    {
+      "id": "044",
+      "county": "Migori",
+      "governor_name": "Dr. George Ochilo M. Ayacko",
+      "party": "",
+      "image_url": "/governors/Dr. George Ochilo M. Ayacko - Governor Migori.jpg"
+    },
+    {
+      "id": "045",
+      "county": "Kisii",
+      "governor_name": "Paul Simba Arati",
+      "party": "",
+      "image_url": "/governors/Paul Simba Arati - Governor Kisii.jpg"
+    },
+    {
+      "id": "046",
+      "county": "Nyamira",
+      "governor_name": "Amos Kimwomi Nyaribo",
+      "party": "",
+      "image_url": "/governors/Amos Kimwomi Nyaribo - Governor Nyamira.jpg"
+    },
+    {
+      "id": "047",
+      "county": "Nairobi",
+      "governor_name": "Sakaja Arthur Johnson",
+      "party": "",
+      "image_url": "/governors/Sakaja Arthur Johnson - Governor Nairobi.jpg"
+    }
+  ],
+  "metadata": {
+    "total_counties": 47,
+    "last_updated": "2024-01-01",
+    "data_source": "Kenyan County Records"
+  }
+}

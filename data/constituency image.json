@@ -1,0 +1,863 @@
+{
+  "constituencies": [
+    {
+      "id": "001",
+      "name": "Changamwe",
+      "mp_name": "Omar Mwinyi Shimbwa",
+      "party": "ODM",
+      "image_url": "/mps/Changamwe – Omar Mwinyi Shimbwa (ODM).jpg"
+    },
+    {
+      "id": "002",
+      "name": "Jomvu",
+      "mp_name": "Bady Twalib Bady",
+      "party": "ODM",
+      "image_url": "/mps/Jomvu – Bady Twalib Bady (ODM).jpg"
+    },
+    {
+      "id": "003",
+      "name": "Kisauni",
+      "mp_name": "Rashid Juma Bedzimba",
+      "party": "ODM",
+      "image_url": "/mps/Kisauni – Rashid Juma Bedzimba (ODM).jpg"
+    },
+    {
+      "id": "004",
+      "name": "Nyali",
+      "mp_name": "Mohamed Ali Mohamed",
+      "party": "UDA",
+      "image_url": "/mps/Nyali – Mohamed Ali Mohamed (UDA).jpg"
+    },
+    {
+      "id": "005",
+      "name": "Likoni",
+      "mp_name": "Mishi Juma Khamisi Mboko",
+      "party": "ODM",
+      "image_url": "/mps/Likoni – Mishi Juma Khamisi Mboko (ODM).jpg"
+    },
+    {
+      "id": "006",
+      "name": "Mvita",
+      "mp_name": "Mohamed Soud Machele",
+      "party": "ODM",
+      "image_url": "/mps/Mvita – Mohamed Soud Machele (ODM).jpg"
+    },
+    {
+      "id": "007",
+      "name": "Msambweni",
+      "mp_name": "Feisal Abdallah Bader Salim",
+      "party": "UDA",
+      "image_url": "/mps/Msambweni – Feisal Abdallah Bader Salim (UDA).jpg"
+    },
+    {
+      "id": "008",
+      "name": "Lunga Lunga",
+      "mp_name": "Mangale Munga Chiforomodo",
+      "party": "UDM",
+      "image_url": "/mps/Lunga Lunga – Mangale Munga Chiforomodo (UDM).jpg"
+    },
+    {
+      "id": "009",
+      "name": "Matuga",
+      "mp_name": "Kassim Sawa Tandaza",
+      "party": "Amani National Congress (ANC)",
+      "image_url": "/mps/Matuga – Kassim Sawa Tandaza (Amani National Congress (ANC)).jpg"
+    },
+    {
+      "id": "010",
+      "name": "Kinango",
+      "mp_name": "Samuel Gonzi Rai",
+      "party": "PAA",
+      "image_url": "/mps/Kinango – Samuel Gonzi Rai (PAA).jpg"
+    },
+    {
+      "id": "011",
+      "name": "Kilifi North",
+      "mp_name": "Owen Yaa Baya",
+      "party": "UDA",
+      "image_url": "/mps/Kilifi North – Owen Yaa Baya (UDA).jpg"
+    },
+    {
+      "id": "012",
+      "name": "Kilifi South",
+      "mp_name": "Richard Ken Chonga Kiti",
+      "party": "ODM",
+      "image_url": "/mps/Kilifi South – Richard Ken Chonga Kiti (ODM).jpg"
+    },
+    {
+      "id": "013",
+      "name": "Kaloleni",
+      "mp_name": "Paul Kahindi Katana",
+      "party": "ODM",
+      "image_url": "/mps/Kaloleni – Paul Kahindi Katana (ODM).jpg"
+    },
+    {
+      "id": "014",
+      "name": "Rabai",
+      "mp_name": "Anthony Kenga Mupe",
+      "party": "PAA",
+      "image_url": "/mps/Rabai – Anthony Kenga Mupe (PAA).jpg"
+    },
+    {
+      "id": "015",
+      "name": "Ganze",
+      "mp_name": "Kenneth Charo Kazungu Tungule",
+      "party": "PAA",
+      "image_url": "/mps/Ganze – Kenneth Charo Kazungu Tungule (PAA).jpg"
+    },
+    {
+      "id": "016",
+      "name": "Malindi",
+      "mp_name": "Amina Laura Mnyazi",
+      "party": "ODM",
+      "image_url": "/mps/Malindi – Amina Laura Mnyazi (ODM).jpg"
+    },
+    {
+      "id": "017",
+      "name": "Magarini",
+      "mp_name": "Harrison Garama Kombe",
+      "party": "ODM",
+      "image_url": "/mps/Magarini – Harrison Garama Kombe (ODM).jpg"
+    },
+    {
+      "id": "018",
+      "name": "Garsen",
+      "mp_name": "Ali Wario Guyo",
+      "party": "ODM",
+      "image_url": "/mps/Garsen – Ali Wario Guyo (ODM).jpg"
+    },
+    {
+      "id": "019",
+      "name": "Galole",
+      "mp_name": "Said Buya Hiribae",
+      "party": "ODM",
+      "image_url": "/mps/Galole – Said Buya Hiribae (ODM).jpg"
+    },
+    {
+      "id": "020",
+      "name": "Bura",
+      "mp_name": "Yakub Adow Kuno",
+      "party": "UPIA",
+      "image_url": "/mps/Bura – Yakub Adow Kuno (UPIA).jpg"
+    },
+    {
+      "id": "021",
+      "name": "Lamu East",
+      "mp_name": "Ruweida Mohamed Obo",
+      "party": "JP",
+      "image_url": "/mps/Lamu East – Ruweida Mohamed Obo (JP).jpg"
+    },
+    {
+      "id": "022",
+      "name": "Lamu West",
+      "mp_name": "Stanley Muiruri Muthama",
+      "party": "JP",
+      "image_url": "/mps/Lamu West – Stanley Muiruri Muthama (JP).jpg"
+    },
+    {
+      "id": "023",
+      "name": "Taveta",
+      "mp_name": "John Okano Bwire",
+      "party": "WDM",
+      "image_url": "/mps/Taveta – John Okano Bwire (WDM).jpg"
+    },
+    {
+      "id": "024",
+      "name": "Wundanyi",
+      "mp_name": "Danson Mwashako Mwakuwona",
+      "party": "WDM",
+      "image_url": "/mps/Wundanyi – Danson Mwashako Mwakuwona (WDM).jpg"
+    },
+    {
+      "id": "025",
+      "name": "Mwatate",
+      "mp_name": "Peter Mbogho Shake",
+      "party": "JP",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "026",
+      "name": "Voi",
+      "mp_name": "Abdi Khamis Chome",
+      "party": "WDM",
+      "image_url": "/mps/Voi – Abdi Khamis Chome (WDM).jpg"
+    },
+    {
+      "id": "027",
+      "name": "Garissa Township",
+      "mp_name": "Barrow Dekow Mohamed (Aden Bare Duale)",
+      "party": "UDA",
+      "image_url": "/mps/Garissa Township – Barrow Dekow Mohamed (Aden Bare Duale) (UDA).jpg"
+    },
+    {
+      "id": "028",
+      "name": "Balambala",
+      "mp_name": "Abdi Omar Shurie",
+      "party": "JP",
+      "image_url": "/mps/Balambala – Abdi Omar Shurie (JP).jpg"
+    },
+    {
+      "id": "029",
+      "name": "Lagdera",
+      "mp_name": "Abdikadir Hussein Mohamed",
+      "party": "ODM",
+      "image_url": "/mps/Lagdera – Abdikadir Hussein Mohamed (ODM).jpg"
+    },
+    {
+      "id": "030",
+      "name": "Dadaab",
+      "mp_name": "Farah Maalim",
+      "party": "WDM",
+      "image_url": "/mps/Dadaab – Farah Maalim (WDM).jpg"
+    },
+    {
+      "id": "031",
+      "name": "Fafi",
+      "mp_name": "Farah Salah Yakub",
+      "party": "UDA",
+      "image_url": "/mps/Fafi – Farah Salah Yakub (UDA).jpg"
+    },
+    {
+      "id": "032",
+      "name": "Ijara",
+      "mp_name": "Abdi Ali Abdi",
+      "party": "NAP-K",
+      "image_url": "/mps/Ijara – Abdi Ali Abdi (NAP-K).jpg"
+    },
+    {
+      "id": "033",
+      "name": "Wajir North",
+      "mp_name": "Ibrahim Abdi Saney",
+      "party": "UDA",
+      "image_url": "/mps/Wajir North – Ibrahim Abdi Saney (UDA).jpg"
+    },
+    {
+      "id": "034",
+      "name": "Wajir East",
+      "mp_name": "Aden Daudi Mohamed",
+      "party": "JP",
+      "image_url": "/mps/Wajir East  – Aden Daudi Mohamed (JP).jpg"
+    },
+    {
+      "id": "035",
+      "name": "Tarbaj",
+      "mp_name": "Hussein Abdi Barre",
+      "party": "UDA",
+      "image_url": "/mps/Tarbaj – Hussein Abdi Barre (UDA).jpg"
+    },
+    {
+      "id": "036",
+      "name": "Wajir West",
+      "mp_name": "Yussuf Mohamed Farah",
+      "party": "ODM",
+      "image_url": "/mps/Wajir West – Yussuf Mohamed Farah (ODM).jpg"
+    },
+    {
+      "id": "037",
+      "name": "Eldas",
+      "mp_name": "Adan Keynan Wehliye",
+      "party": "JP",
+      "image_url": "/mps/Eldas – Adan Keynan Wehliye (JP).jpg"
+    },
+    {
+      "id": "038",
+      "name": "Wajir South",
+      "mp_name": "Mohamed Aden Adow",
+      "party": "ODM",
+      "image_url": "/mps/Wajir South – Mohamed Aden Adow (ODM).jpg"
+    },
+    {
+      "id": "039",
+      "name": "Mandera West",
+      "mp_name": "Adan Haji Yussuf",
+      "party": "UDM",
+      "image_url": "/mps/Mandera West  – Adan Haji Yussuf (UDM).jpg"
+    },
+    {
+      "id": "040",
+      "name": "Banissa",
+      "mp_name": "Kulow Maalim Hassan",
+      "party": "UDM",
+      "image_url": "/mps/Banissa – Kulow Maalim Hassan (UDM).jpg"
+    },
+    {
+      "id": "041",
+      "name": "Mandera North",
+      "mp_name": "Bashir Sheikh Abdullahi",
+      "party": "UDM",
+      "image_url": "/mps/Mandera North – Bashir Sheikh Abdullahi (UDM).jpg"
+    },
+    {
+      "id": "042",
+      "name": "Mandera South",
+      "mp_name": "Abdul Ebrahim Haro",
+      "party": "UDM",
+      "image_url": "/mps/Mandera South – Abdul Ebrahim Haro (UDM).jpg"
+    },
+    {
+      "id": "043",
+      "name": "Mandera East",
+      "mp_name": "Husseinweytan Mohamed Abdirahman",
+      "party": "ODM",
+      "image_url": "/mps/Mandera East – Husseinweytan Mohamed Abdirahman (ODM).jpg"
+    },
+    {
+      "id": "044",
+      "name": "Lafey",
+      "mp_name": "Mohamed Abdi Abdirahman",
+      "party": "JP",
+      "image_url": "/mps/Lafey – Mohamed Abdi Abdirahman (JP).jpg"
+    },
+    {
+      "id": "045",
+      "name": "Moyale",
+      "mp_name": "Guyo Waqo Jaldesa",
+      "party": "UPIA",
+      "image_url": "/mps/Moyale – Guyo Waqo Jaldesa (UPIA).jpg"
+    },
+    {
+      "id": "046",
+      "name": "North Horr",
+      "mp_name": "Adhe Wario Guyo",
+      "party": "KANU",
+      "image_url": "/mps/North Horr – Adhe Wario Guyo (KANU).jpg"
+    },
+    {
+      "id": "047",
+      "name": "Saku",
+      "mp_name": "Dido Ali Raso",
+      "party": "UDA",
+      "image_url": "/mps/Saku – Dido Ali Raso (UDA).jpg"
+    },
+    {
+      "id": "048",
+      "name": "Laisamis",
+      "mp_name": "Joseph Lemasolai Lekuton",
+      "party": "UDM",
+      "image_url": "/mps/Laisamis – Joseph Lemasolai Lekuton (UDM).jpg"
+    },
+    {
+      "id": "049",
+      "name": "Isiolo North",
+      "mp_name": "Joseph Samal Lomwa",
+      "party": "JP",
+      "image_url": "/mps/Isiolo North – Joseph Samal Lomwa (JP).jpg"
+    },
+    {
+      "id": "050",
+      "name": "Isiolo South",
+      "mp_name": "Bidu Mohamed Tubi",
+      "party": "JP",
+      "image_url": "/mps/Isiolo South – Bidu Mohamed Tubi (JP).jpg"
+    },
+    {
+      "id": "051",
+      "name": "Igembe South",
+      "mp_name": "John Paul Mwirigi",
+      "party": "UDA",
+      "image_url": "/mps/Igembe South – John Paul Mwirigi (UDA).jpg"
+    },
+    {
+      "id": "052",
+      "name": "Igembe Central",
+      "mp_name": "Daniel Kiili Karitho",
+      "party": "JP",
+      "image_url": "/mps/Igembe Central – Daniel Kiili Karitho (JP).jpg"
+    },
+    {
+      "id": "053",
+      "name": "Igembe North",
+      "mp_name": "Julius Taitumu M'anaiba",
+      "party": "UDA",
+      "image_url": "/mps/Igembe North – Julius Taitumu M'anaiba (UDA).jpg"
+    },
+    {
+      "id": "054",
+      "name": "Tigania West",
+      "mp_name": "John Kanyuithia Mutunga",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "055",
+      "name": "Tigania East",
+      "mp_name": "Lawrence Mpuru Aburi",
+      "party": "NOPEU",
+      "image_url": "/mps/Tigania East – Lawrence Mpuru Aburi (NOPEU).jpg"
+    },
+    {
+      "id": "056",
+      "name": "North Imenti",
+      "mp_name": "Abdul Rahim Dawood",
+      "party": "Independent",
+      "image_url": "/mps/North Imenti – Abdul Rahim Dawood (Independent).jpg"
+    },
+    {
+      "id": "057",
+      "name": "Buuri",
+      "mp_name": "Mugambi Murwithania Rindikiri",
+      "party": "UDA",
+      "image_url": "/mps/Buuri – Mugambi Murwithania Rindikiri (UDA).jpg"
+    },
+    {
+      "id": "058",
+      "name": "Central Imenti",
+      "mp_name": "Moses Nguchine Kirima",
+      "party": "UDA",
+      "image_url": "/mps/Central Imenti – Moses Nguchine Kirima (UDA).jpg"
+    },
+    {
+      "id": "059",
+      "name": "South Imenti",
+      "mp_name": "Dr Shadrack Mwiti Ithinji",
+      "party": "JP",
+      "image_url": "/mps/South Imenti – Dr Shadrack Mwiti Ithinji (JP).jpg"
+    },
+    {
+      "id": "060",
+      "name": "Maara",
+      "mp_name": "Japhet Miriti Kareke Mbiuki",
+      "party": "UDA",
+      "image_url": "/mps/Maara – Japhet Miriti Kareke Mbiuki (UDA).jpg"
+    },
+    {
+      "id": "061",
+      "name": "Chuka / Igambang'ombe",
+      "mp_name": "Patrick Munene Ntwiga",
+      "party": "UDA",
+      "image_url": "/mps/Chuka   – Patrick Munene Ntwiga (UDA).jpg"
+    },
+    {
+      "id": "062",
+      "name": "Tharaka",
+      "mp_name": "George Gitonga Murugara",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "063",
+      "name": "Manyatta",
+      "mp_name": "John Gitonga Mwaniki Mukunji",
+      "party": "UDA",
+      "image_url": "/mps/Manyatta – John Gitonga Mwaniki Mukunji (UDA).jpg"
+    },
+    {
+      "id": "064",
+      "name": "Runyenjes",
+      "mp_name": "Eric Muchangi Njiru Karemba",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "065",
+      "name": "Mbeere South",
+      "mp_name": "Bernard Muriuki Nebart",
+      "party": "Independent",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "066",
+      "name": "Mbeere North",
+      "mp_name": "Geoffrey Kariuki Kiringa Ruku",
+      "party": "DP",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "067",
+      "name": "Mwingi North",
+      "mp_name": "Paul Musyimi Nzengu",
+      "party": "WDM",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "068",
+      "name": "Mwingi West",
+      "mp_name": "Charles Ngusya Nguna",
+      "party": "WDM",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "069",
+      "name": "Mwingi Central",
+      "mp_name": "Gideon Mutemi Mulyungi",
+      "party": "WDM",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "070",
+      "name": "Kitui West",
+      "mp_name": "Edith Vethi Nyenze",
+      "party": "WDM",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "071",
+      "name": "Kitui Rural",
+      "mp_name": "David Mwalika Mboni",
+      "party": "WDM",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "072",
+      "name": "Kitui Central",
+      "mp_name": "Benson Makali Mulu",
+      "party": "WDM",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "073",
+      "name": "Kitui East",
+      "mp_name": "Nimrod Mbithuka Mbai",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "074",
+      "name": "Kitui South",
+      "mp_name": "Rachael Kaki Nyamai",
+      "party": "JP",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "075",
+      "name": "Masinga",
+      "mp_name": "Joshua Mbithi Mutua Mwalyo",
+      "party": "Independent",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "076",
+      "name": "Yatta",
+      "mp_name": "Robert Ngui Basil",
+      "party": "WDM",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "077",
+      "name": "Kangundo",
+      "mp_name": "Fabian Kyule Muli",
+      "party": "GDDP",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "078",
+      "name": "Matungulu",
+      "mp_name": "Stephen Mutinda Mule",
+      "party": "WDM",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "079",
+      "name": "Kathiani",
+      "mp_name": "Robert Mbui",
+      "party": "WDM",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "080",
+      "name": "Mavoko",
+      "mp_name": "Patrick Makau King'ola",
+      "party": "WDM",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "081",
+      "name": "Machakos Town",
+      "mp_name": "Caleb Mutiso Mule",
+      "party": "MCCP",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "082",
+      "name": "Mwala",
+      "mp_name": "Vincent Musyoka Musau",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "083",
+      "name": "Mbooni",
+      "mp_name": "Erastus Kivasu Nzioka",
+      "party": "WDM",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "084",
+      "name": "Kilome",
+      "mp_name": "Thuddeus Kithua Nzambia",
+      "party": "WDM",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "085",
+      "name": "Kaiti",
+      "mp_name": "Joshua Kivinda Kimilu",
+      "party": "WDM",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "086",
+      "name": "Makueni",
+      "mp_name": "Suzanne Ndunge Kiamba",
+      "party": "WDM",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "087",
+      "name": "Kibwezi West",
+      "mp_name": "Eckomas Mwengi Mutuse",
+      "party": "MCCP",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "088",
+      "name": "Kibwezi East",
+      "mp_name": "Jessica Nduku Kiko Mbalu",
+      "party": "WDM",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "089",
+      "name": "Kinangop",
+      "mp_name": "Zachary Kwenya Thuku",
+      "party": "JP",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "090",
+      "name": "Kipipiri",
+      "mp_name": "Wanjiku Muhia",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "091",
+      "name": "Ol Kalou",
+      "mp_name": "David Njuguna Kiaraho",
+      "party": "JP",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "092",
+      "name": "Ol Joro Orok",
+      "mp_name": "Michael Mwangi Muchira",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "093",
+      "name": "Ndaragwa",
+      "mp_name": "George N. Gachagua",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "094",
+      "name": "Tetu",
+      "mp_name": "Geoffrey Wandeto Mwangi",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "095",
+      "name": "Kieni",
+      "mp_name": "Antony Njoroge Wainaina",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "096",
+      "name": "Mathira",
+      "mp_name": "Eric Mwangi Kahugu",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "097",
+      "name": "Othaya",
+      "mp_name": "Micheal Wambugu Wainaina",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "098",
+      "name": "Mukurweini",
+      "mp_name": "John Philip Gichohi Kaguchia",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "099",
+      "name": "Nyeri Town",
+      "mp_name": "Duncan Maina Mathenge",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "100",
+      "name": "Mwea",
+      "mp_name": "Mary Maingi",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "101",
+      "name": "Gichugu",
+      "mp_name": "Robert Gichimu Githinji",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "102",
+      "name": "Ndia",
+      "mp_name": "George Macharia Kariuki GK",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "103",
+      "name": "Kirinyaga Central",
+      "mp_name": "Joseph Gachoki Gitari",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "104",
+      "name": "Kangema",
+      "mp_name": "Peter Irungu Kihungi",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "105",
+      "name": "Mathioya",
+      "mp_name": "Edwin Mugo Gichuki",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "106",
+      "name": "Kiharu",
+      "mp_name": "Samson Ndinda Nyoro",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "107",
+      "name": "Kigumo",
+      "mp_name": "Joseph Kamau Munyoro",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "108",
+      "name": "Maragwa",
+      "mp_name": "Mary Wamaua Waithira Njoroge",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "109",
+      "name": "Kandara",
+      "mp_name": "Chege Njuguna (Alice Muthoni Wahome)",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "110",
+      "name": "Gatanga",
+      "mp_name": "Edward Muriu Wakili",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "111",
+      "name": "Gatundu South",
+      "mp_name": "Gabriel Gathuka Kagombe",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "112",
+      "name": "Gatundu North",
+      "mp_name": "Elijah Njore Njoroge Kururia",
+      "party": "Independent",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "113",
+      "name": "Juja",
+      "mp_name": "George Koimburi Ndung'u",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "114",
+      "name": "Thika Town",
+      "mp_name": "Alice Wambui Ng'ang'a",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "115",
+      "name": "Ruiru",
+      "mp_name": "Simon Nganga Kingara",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "116",
+      "name": "Githunguri",
+      "mp_name": "Gathoni Wamuchomba",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "117",
+      "name": "Kiambu",
+      "mp_name": "John Machua Waithaka",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "118",
+      "name": "Kiambaa",
+      "mp_name": "John Njuguna Wanjiku",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "119",
+      "name": "Kabete",
+      "mp_name": "James Githua Kamau Wamacukuru",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "120",
+      "name": "Kikuyu",
+      "mp_name": "Anthony Kimani Ichung'wah",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "121",
+      "name": "Limuru",
+      "mp_name": "John Kiragu Chege",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    },
+    {
+      "id": "122",
+      "name": "Lari",
+      "mp_name": "Joseph Mburu Kahangara",
+      "party": "UDA",
+      "image_url": "/placeholder.svg"
+    }
+  ],
+  "metadata": {
+    "total_constituencies": 122,
+    "last_updated": "2024-01-01",
+    "data_source": "Kenyan Parliament Records"
+  }
+}
